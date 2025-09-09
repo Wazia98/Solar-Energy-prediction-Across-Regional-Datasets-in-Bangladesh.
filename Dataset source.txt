@@ -1,0 +1,1 @@
+NASA Langley Research Center. (n.d.). NASA POWER Data Access Viewer (DAV) [Web application]. Version X.Y.Z. Retrieved August 2025, from https://power.larc.nasa.gov/data-access-viewer/
